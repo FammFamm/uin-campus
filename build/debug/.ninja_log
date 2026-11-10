@@ -1,5 +1,7 @@
 # ninja log v5
-95	6817	1793764360965390047	CMakeFiles/uincampus_core.dir/src/version.cpp.o	bc718d8681e98478
-6818	20762	1793764374903526618	libuincampus_core.a	b162fb0ece812611
-98	29582	1793764383725240558	CMakeFiles/uin_campus.dir/app/main.cpp.o	2f01ed7048dafedf
-29583	35572	1793764389716723100	uin_campus	e0694aa389b652fe
+1	1054	1794295317105482700	CMakeFiles/uincampus_core.dir/src/version.cpp.o	87f2acb96a764dbc
+1	1101	1794295317152484904	CMakeFiles/uincampus_core.dir/src/regles.cpp.o	b6261b8532a5d7a7
+1313	9445	1794296280653641516	CMakeFiles/uincampus_core.dir/src/saisie.cpp.o	5aef41e5551dfee7
+1315	10233	1794296281453668534	CMakeFiles/uin_campus.dir/app/main.cpp.o	8deed6acf096d050
+9445	11688	1794296282906717638	libuincampus_core.a	e9c44902bcaddb9d
+11688	13169	1794296284388767769	uin_campus	e0694aa389b652fe
