@@ -1,4 +1,0 @@
-/home/famm/Bureau/uin-campus/build/debug/CMakeFiles/uincampus_core.dir
-/home/famm/Bureau/uin-campus/build/debug/CMakeFiles/uin_campus.dir
-/home/famm/Bureau/uin-campus/build/debug/CMakeFiles/edit_cache.dir
-/home/famm/Bureau/uin-campus/build/debug/CMakeFiles/rebuild_cache.dir

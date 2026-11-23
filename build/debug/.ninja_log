@@ -1,8 +1,0 @@
-# ninja log v5
-3	1135	1795461336541445794	CMakeFiles/uincampus_core.dir/src/regles.cpp.o	58b73e0a8fd36c9e
-3	1209	1795461336615449029	CMakeFiles/uincampus_core.dir/src/version.cpp.o	e7030ca569f18647
-1135	9028	1795461344430790461	CMakeFiles/uincampus_core.dir/src/calculs.cpp.o	eb5a9b652836189b
-4	11179	1795461346580884306	CMakeFiles/uincampus_core.dir/src/saisie.cpp.o	41cf0d1b55db668c
-1209	11229	1795461346618885964	CMakeFiles/uin_campus.dir/app/main.cpp.o	ad3c76f8ce675895
-11180	17435	1795461352836157122	libuincampus_core.a	398e6167fba2031a
-17435	21640	1795461357044340487	uin_campus	e0694aa389b652fe
