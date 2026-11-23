@@ -1,26 +1,32 @@
 [
 {
-  "directory": "/home/famm/uin-campus/build/debug",
-  "command": "/usr/bin/c++ -DUIN_VERSION=\\\"0.1.0\\\" -I/home/famm/uin-campus/include -g -std=gnu++23 -Wall -Wextra -Wpedantic -Wshadow -Wconversion -fno-omit-frame-pointer -o CMakeFiles/uincampus_core.dir/src/version.cpp.o -c /home/famm/uin-campus/src/version.cpp",
-  "file": "/home/famm/uin-campus/src/version.cpp",
+  "directory": "/home/famm/Bureau/uin-campus/build/debug",
+  "command": "/usr/bin/c++ -DUIN_VERSION=\\\"0.1.0\\\" -I/home/famm/Bureau/uin-campus/include -g -std=gnu++23 -Wall -Wextra -Wpedantic -Wshadow -Wconversion -fno-omit-frame-pointer -o CMakeFiles/uincampus_core.dir/src/version.cpp.o -c /home/famm/Bureau/uin-campus/src/version.cpp",
+  "file": "/home/famm/Bureau/uin-campus/src/version.cpp",
   "output": "CMakeFiles/uincampus_core.dir/src/version.cpp.o"
 },
 {
-  "directory": "/home/famm/uin-campus/build/debug",
-  "command": "/usr/bin/c++ -DUIN_VERSION=\\\"0.1.0\\\" -I/home/famm/uin-campus/include -g -std=gnu++23 -Wall -Wextra -Wpedantic -Wshadow -Wconversion -fno-omit-frame-pointer -o CMakeFiles/uincampus_core.dir/src/regles.cpp.o -c /home/famm/uin-campus/src/regles.cpp",
-  "file": "/home/famm/uin-campus/src/regles.cpp",
+  "directory": "/home/famm/Bureau/uin-campus/build/debug",
+  "command": "/usr/bin/c++ -DUIN_VERSION=\\\"0.1.0\\\" -I/home/famm/Bureau/uin-campus/include -g -std=gnu++23 -Wall -Wextra -Wpedantic -Wshadow -Wconversion -fno-omit-frame-pointer -o CMakeFiles/uincampus_core.dir/src/regles.cpp.o -c /home/famm/Bureau/uin-campus/src/regles.cpp",
+  "file": "/home/famm/Bureau/uin-campus/src/regles.cpp",
   "output": "CMakeFiles/uincampus_core.dir/src/regles.cpp.o"
 },
 {
-  "directory": "/home/famm/uin-campus/build/debug",
-  "command": "/usr/bin/c++ -DUIN_VERSION=\\\"0.1.0\\\" -I/home/famm/uin-campus/include -g -std=gnu++23 -Wall -Wextra -Wpedantic -Wshadow -Wconversion -fno-omit-frame-pointer -o CMakeFiles/uincampus_core.dir/src/saisie.cpp.o -c /home/famm/uin-campus/src/saisie.cpp",
-  "file": "/home/famm/uin-campus/src/saisie.cpp",
+  "directory": "/home/famm/Bureau/uin-campus/build/debug",
+  "command": "/usr/bin/c++ -DUIN_VERSION=\\\"0.1.0\\\" -I/home/famm/Bureau/uin-campus/include -g -std=gnu++23 -Wall -Wextra -Wpedantic -Wshadow -Wconversion -fno-omit-frame-pointer -o CMakeFiles/uincampus_core.dir/src/saisie.cpp.o -c /home/famm/Bureau/uin-campus/src/saisie.cpp",
+  "file": "/home/famm/Bureau/uin-campus/src/saisie.cpp",
   "output": "CMakeFiles/uincampus_core.dir/src/saisie.cpp.o"
 },
 {
-  "directory": "/home/famm/uin-campus/build/debug",
-  "command": "/usr/bin/c++ -I/home/famm/uin-campus/include -g -std=gnu++23 -Wall -Wextra -Wpedantic -Wshadow -Wconversion -fno-omit-frame-pointer -o CMakeFiles/uin_campus.dir/app/main.cpp.o -c /home/famm/uin-campus/app/main.cpp",
-  "file": "/home/famm/uin-campus/app/main.cpp",
+  "directory": "/home/famm/Bureau/uin-campus/build/debug",
+  "command": "/usr/bin/c++ -DUIN_VERSION=\\\"0.1.0\\\" -I/home/famm/Bureau/uin-campus/include -g -std=gnu++23 -Wall -Wextra -Wpedantic -Wshadow -Wconversion -fno-omit-frame-pointer -o CMakeFiles/uincampus_core.dir/src/calculs.cpp.o -c /home/famm/Bureau/uin-campus/src/calculs.cpp",
+  "file": "/home/famm/Bureau/uin-campus/src/calculs.cpp",
+  "output": "CMakeFiles/uincampus_core.dir/src/calculs.cpp.o"
+},
+{
+  "directory": "/home/famm/Bureau/uin-campus/build/debug",
+  "command": "/usr/bin/c++ -I/home/famm/Bureau/uin-campus/include -g -std=gnu++23 -Wall -Wextra -Wpedantic -Wshadow -Wconversion -fno-omit-frame-pointer -o CMakeFiles/uin_campus.dir/app/main.cpp.o -c /home/famm/Bureau/uin-campus/app/main.cpp",
+  "file": "/home/famm/Bureau/uin-campus/app/main.cpp",
   "output": "CMakeFiles/uin_campus.dir/app/main.cpp.o"
 }
 ]
