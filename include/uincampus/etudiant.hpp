@@ -1,6 +1,7 @@
 #pragma once
 
 #include "uincampus/note.hpp"
+#include "uincampus/personne.hpp"
 #include "uincampus/regles.hpp"
 #include "uincampus/ue.hpp"
 #include <initializer_list>
@@ -26,7 +27,7 @@ struct ResultatUE {
 /// Étudiant inscrit à l'UIN.
 /// Invariants : matricule, nom et prénom non vides ; au plus un résultat par
 /// code d'UE.
-class Etudiant {
+class Etudiant : public Personne {
 public:
   /// @throws std::invalid_argument si le matricule, le nom ou le prénom est
   /// vide
@@ -37,12 +38,7 @@ public:
   /// @throws std::invalid_argument si l'identité est invalide
   Etudiant(Identite identite, std::initializer_list<ResultatUE> resultats);
 
-  [[nodiscard]] const std::string &matricule() const {
-    return identite_.matricule;
-  }
-  [[nodiscard]] const std::string &nom() const { return identite_.nom; }
-  [[nodiscard]] const std::string &prenom() const { return identite_.prenom; }
-  [[nodiscard]] std::string nomComplet() const;
+  [[nodiscard]] const std::string &matricule() const { return matricule_; }
 
   void enregistrerResultat(const UE &ue, Note note);
   [[nodiscard]] const std::vector<ResultatUE> &resultats() const {
@@ -59,7 +55,7 @@ public:
   [[nodiscard]] Mention mention() const;
 
 private:
-  Identite identite_;
+  std::string matricule_;
   std::vector<ResultatUE> resultats_;
 };
 
