@@ -41,6 +41,7 @@ add_library(uincampus_core
     src/calculs.cpp
     src/note.cpp
     src/ue.cpp
+    src/semestre.cpp
     src/personne.cpp
     src/etudiant.cpp
     src/enseignant.cpp
