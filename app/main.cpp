@@ -169,7 +169,7 @@ int main(int argc, char *argv[]) {
     for (int i{1}; i <= nbUE; ++i) {
       try {
         semestre.ajouterUE(saisirUE(i));
-      } catch (const std::invalid_argument &e) {
+      } catch (const uin::ConflitDonnees &e) {
         std::println(stderr, "  {} — UE ignorée", e.what());
       }
     }
@@ -216,8 +216,14 @@ int main(int argc, char *argv[]) {
       annuaire.push_back(&etudiant);
     }
     afficherAnnuaire(annuaire);
-  } catch (const std::exception &e) {
+  } catch (const uin::SaisieInterrompue &e) {
+    std::println(stderr, "\n{}", e.what());
+    return 2;
+  } catch (const uin::ErreurUIN &e) {
     std::println(stderr, "Erreur : {}", e.what());
+    return EXIT_FAILURE;
+  } catch (const std::exception &e) {
+    std::println(stderr, "Erreur inattendue : {}", e.what());
     return EXIT_FAILURE;
   }
 

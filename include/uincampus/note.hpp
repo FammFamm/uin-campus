@@ -2,6 +2,9 @@
 
 #include "uincampus/regles.hpp"
 
+#include <expected>
+#include <string>
+
 namespace uin {
 
 /// Note sur 20.
@@ -10,6 +13,9 @@ class Note {
 public:
   /// @throws std::invalid_argument si la valeur est hors de [noteMin ; noteMax]
   explicit Note(double valeur);
+
+  /// Version sans exception du constructeur : la note, ou le message d'erreur.
+  [[nodiscard]] static std::expected<Note, std::string> essayer(double valeur);
 
   /// Construit une note sur 20 à partir d'une note sur un autre barème (ex. 45
   /// sur 60 -> 15).
